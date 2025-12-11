@@ -1,0 +1,371 @@
+/* ==================== AI Voice Agent Modal Styles ==================== */
+
+.ai-voice-agent-modal {
+  width: 650px;
+  max-width: 90vw;
+  height: 80vh;
+  max-height: 700px;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+.ai-voice-agent-modal .modal-content {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* ==================== Modal Header ==================== */
+
+.ai-voice-agent-modal .modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  flex-shrink: 0;
+}
+
+.ai-voice-agent-modal .modal-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2em;
+  font-weight: 600;
+}
+
+.ai-voice-agent-modal .modal-icon {
+  color: var(--interactive-accent);
+}
+
+.ai-voice-agent-modal .provider-info {
+  font-size: 0.85em;
+  color: var(--text-muted);
+  padding: 4px 8px;
+  background-color: var(--background-secondary);
+  border-radius: 4px;
+}
+
+.ai-voice-agent-modal .header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ai-voice-agent-modal .header-btn {
+  background: none;
+  border: none;
+  padding: 6px;
+  cursor: pointer;
+  border-radius: 4px;
+  color: var(--text-muted);
+  transition: all 0.15s ease;
+}
+
+.ai-voice-agent-modal .header-btn:hover {
+  background-color: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+/* ==================== Chat Container ==================== */
+
+.ai-voice-agent-modal .chat-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: var(--background-primary);
+}
+
+/* ==================== Welcome Message ==================== */
+
+.ai-voice-agent-modal .welcome-message {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-muted);
+}
+
+.ai-voice-agent-modal .welcome-message h3 {
+  margin-bottom: 10px;
+  color: var(--text-normal);
+}
+
+.ai-voice-agent-modal .welcome-message p {
+  font-size: 0.95em;
+}
+
+/* ==================== Chat Messages ==================== */
+
+.ai-voice-agent-modal .chat-message {
+  padding: 12px 16px;
+  border-radius: 12px;
+  max-width: 85%;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ai-voice-agent-modal .chat-message.user {
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+}
+
+.ai-voice-agent-modal .chat-message.assistant {
+  background-color: var(--background-secondary);
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+
+.ai-voice-agent-modal .message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.8em;
+  opacity: 0.8;
+}
+
+.ai-voice-agent-modal .role-badge {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ai-voice-agent-modal .timestamp {
+  font-size: 0.9em;
+}
+
+.ai-voice-agent-modal .message-content {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+/* ==================== Audio Controls ==================== */
+
+.ai-voice-agent-modal .audio-controls {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.ai-voice-agent-modal .audio-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  font-size: 0.85em;
+  background-color: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.ai-voice-agent-modal .audio-btn:hover {
+  background-color: var(--background-modifier-hover);
+  border-color: var(--interactive-accent);
+}
+
+.ai-voice-agent-modal .audio-btn.stop-btn:hover {
+  border-color: var(--text-error);
+  color: var(--text-error);
+}
+
+/* ==================== Source Notes ==================== */
+
+.ai-voice-agent-modal .source-notes {
+  margin-top: 12px;
+  font-size: 0.85em;
+}
+
+.ai-voice-agent-modal .source-notes details {
+  background-color: var(--background-primary);
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+
+.ai-voice-agent-modal .source-notes summary {
+  cursor: pointer;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.ai-voice-agent-modal .source-notes summary:hover {
+  color: var(--text-normal);
+}
+
+.ai-voice-agent-modal .source-notes ul {
+  margin: 8px 0 0 0;
+  padding-left: 20px;
+}
+
+.ai-voice-agent-modal .source-notes li {
+  margin: 4px 0;
+}
+
+.ai-voice-agent-modal .source-notes a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+.ai-voice-agent-modal .source-notes a:hover {
+  text-decoration: underline;
+}
+
+/* ==================== Loading Indicator ==================== */
+
+.ai-voice-agent-modal .loading-indicator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background-color: var(--background-secondary);
+  border-radius: 12px;
+  border-bottom-left-radius: 4px;
+  align-self: flex-start;
+  color: var(--text-muted);
+}
+
+.ai-voice-agent-modal .spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==================== Error Message ==================== */
+
+.ai-voice-agent-modal .error-message {
+  padding: 12px 16px;
+  background-color: rgba(var(--color-red-rgb), 0.1);
+  border: 1px solid var(--text-error);
+  border-radius: 8px;
+  color: var(--text-error);
+  align-self: center;
+}
+
+.ai-voice-agent-modal .error-icon {
+  margin-right: 4px;
+}
+
+/* ==================== Input Area ==================== */
+
+.ai-voice-agent-modal .input-area {
+  display: flex;
+  gap: 10px;
+  padding: 15px 20px;
+  border-top: 1px solid var(--background-modifier-border);
+  background-color: var(--background-primary);
+  flex-shrink: 0;
+}
+
+.ai-voice-agent-modal .chat-input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  background-color: var(--background-primary);
+  color: var(--text-normal);
+  font-size: 1em;
+  transition: border-color 0.15s ease;
+}
+
+.ai-voice-agent-modal .chat-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+}
+
+.ai-voice-agent-modal .chat-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ai-voice-agent-modal .send-btn {
+  padding: 12px 20px;
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ai-voice-agent-modal .send-btn:hover {
+  background-color: var(--interactive-accent-hover);
+}
+
+.ai-voice-agent-modal .send-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ==================== Scrollbar Styling ==================== */
+
+.ai-voice-agent-modal .chat-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.ai-voice-agent-modal .chat-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ai-voice-agent-modal .chat-container::-webkit-scrollbar-thumb {
+  background-color: var(--background-modifier-border);
+  border-radius: 4px;
+}
+
+.ai-voice-agent-modal .chat-container::-webkit-scrollbar-thumb:hover {
+  background-color: var(--background-modifier-border-hover);
+}
+
+/* ==================== Responsive Styles ==================== */
+
+@media (max-width: 600px) {
+  .ai-voice-agent-modal {
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    border-radius: 0;
+  }
+
+  .ai-voice-agent-modal .chat-message {
+    max-width: 95%;
+  }
+
+  .ai-voice-agent-modal .modal-header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .ai-voice-agent-modal .provider-info {
+    order: 3;
+    width: 100%;
+    text-align: center;
+  }
+}

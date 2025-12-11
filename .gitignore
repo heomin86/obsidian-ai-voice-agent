@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+main.js
+*.js.map
+
+# npm
+npm-debug.log
+package-lock.json
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript cache
+*.tsbuildinfo

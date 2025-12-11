@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-ai-voice-agent",
+  "name": "AI Voice Agent",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "AI voice agent with ElevenLabs TTS integration - search vault notes and get voice responses",
+  "author": "heomin",
+  "authorUrl": "https://github.com/heomin",
+  "isDesktopOnly": false
+}
